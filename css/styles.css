@@ -61,6 +61,7 @@ h1, h2, h3, h4 {
 .portfolio-navbar {
     background-color: var(--cream);
     border-bottom: 1px solid var(--beige);
+    padding 18px 0;
 }
 
 .portfolio-navbar .navbar-brand {
@@ -73,7 +74,8 @@ h1, h2, h3, h4 {
 .portfolio-navbar .nav-link {
     font-family: var(--font-body);
     color: var(--charcoal);
-    font-size: 0.9rem;
+    font-size: 0.95rem;
+    padding: 10px 12px;
     border-radius: 20px;
     transition: all 0.3s ease;
 }
