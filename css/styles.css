@@ -735,30 +735,6 @@ h1, h2, h3, h4 {
     margin-bottom: 40px;
 }
 
-.activities-card {
-    background-color: var(--cream);
-    border: 1px solid var(--beige);
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 4px 15px rgba(51, 54, 56, 0.05);
-}
-
-.activities-card-header {
-    padding: 25px 30px;
-    border-bottom: 1px solid var(--beige);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-}
-
-.activities-card-header h3 {
-    font-family: var(--font-heading);
-    font-size: 1.4rem;
-    margin: 0;
-    color: var(--charcoal);
-}
-
 .activities-list {
     padding: 10px 30px;
 }
