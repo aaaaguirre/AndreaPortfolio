@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrea Aguirre's Interactive Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css?family=Bricolage+Grotesque|Instrument+Sans|Space+Mono">
+
+    <!-- My stylesheet-->
+     <link href="css/styles.css" rel="stylesheet" type="text/css">
+
+</head>
+<body>
+<body data-bs-spy="scroll" data-bs-target="#navbar-main" data-bs-smooth-scroll="true" tabindex="0">
+
+    <!-- Navigation -->
+    <nav id="navbar-main" class="navbar navbar-expand-lg navbar-light fixed-top portfolio-navbar">
+        <div class="container">
+
+            <!-- Website name -->
+            <a id="homeName" class="navbar-brand" href="#home">Andrea Aguirre</a>
+
+            <!-- Mobile hamburger button -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarContent"
+                aria-controls="navbarContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation links -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav nav-pills ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Technical Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#activities">Activities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Introduction -->
+            <div class="col-lg-7 hero-content">
+                <p class="hero-label"> Welcome to my portfolio! </p>
+                <h1> Hello, I'm <span>Andrea.</span> </h1>
+                <h2> Aspiring IT Manager & Computing Student  </h2>
+                <p class="hero-description"> Passionate about technology, problem-solving and contributing to successful IT projects. </p>
+                <a href="#projects" class="btn btn-custom"> Explore My Projects </a>
+                <a href="#about" class="btn btn-outline-custom"> About Me </a>
+            </div>
+
+            <!-- Profile Image -->
+            <div class="col-lg-5 hero-image">
+                <img src="images/profile-photo.jpeg" alt="Portrait of Andrea Aguirre" class="profile-photo">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Me Section -->
+<section id="about" class="about-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Heading -->
+            <div class="col-lg-4">
+                <p class="section-label"> GET TO KNOW ME </p>
+                <h2 class="section-title"> About Me </h2>
+            </div>
+
+            <!-- Content -->
+            <div class="col-lg-8">
+                <p class="about-description">I'm a final-year Computing with Information Technology Management student at Technological University Dublin, aspiring to build a career in IT management. I have a strong interest in technology, cloud computing and IT infrastructure, and enjoy exploring how technology can solve real-world challenges.</p>
+                <p>Through my academic projects and professional experience, including my internship at IBM, I've developed technical, analytical and problem-solving skills while gaining valuable experience working in a professional IT environment.</p>
+                <p>I'm a motivated and adaptable individual who enjoys learning new technologies, collaborating with others and taking on new challenges. I'm now looking forward to applying my knowledge and continuing to develop within a graduate IT role.</p>
+                <a href="images/AndreaAguirre2026.pdf" target="_blank" class="btn btn-custom mt-3"> <i class="bi bi-file-earmark-pdf"></i>View My CV</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="education-section">
+    <div class="container">
+        <div class="section-heading">
+            <p class="section-label">MY ACADEMIC JOURNEY</p>
+            <h2 class="section-title">Education</h2>
+        </div>
+        <div class="education-entry">
+            <div class="row align-items-start">
+
+                <!-- Degree and dates -->
+                <div class="col-lg-5">
+                    <div class="education-course">
+                        <span class="education-icon"><i class="bi bi-mortarboard-fill"></i></span>
+                        <div>
+                            <h3>Cloud Computing</h3>
+                            <p class="date-label"> SEPTEMBER 2023 — PRESENT </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- University details -->
+                <div class="col-lg-7">
+                    <div class="education-details">
+                        <h3>Technological University Dublin</h3>
+                        <p> BSc (Honours) in Cloud Computing </p>
+                        <p class="institution-location"> Tallaght Campus · Dublin, Ireland </p>
+                        <span class="education-tag">Level 8</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module dropdown -->
+            <div class="accordion education-accordion" id="moduleAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingModules">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#moduleContent" aria-expanded="false" aria-controls="moduleContent"><i class="bi bi-journal-bookmark me-2"></i> View Modules </button>
+                    </h2>
+                    <div id="moduleContent" class="accordion-collapse collapse" aria-labelledby="headingModules" data-bs-parent="#moduleAccordion">
+                        <div class="accordion-body">
+                        <div class="module-year">
+                            <h4>Year 2 - Completed</h4>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <ul>
+                                        <li>Advanced Database Technologies</li>
+                                        <li>Client Side Web Development</li>
+                                        <li>Database Admin & Analysis</li>
+                                        <li>Discrete Mathematics 2</li>
+                                        <li>Information Security</li>
+                                        <li>IT Scripting & Automation</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul>
+                                        <li>IT Service Management</li>
+                                        <li>Management Science</li>
+                                        <li>Network Fundamentals</li>
+                                        <li>Project</li>
+                                        <li>Routing & Switching Essentials</li>
+                                        <li>Software Quality Assurance & Testing</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                            <div class="module-year">
+                                <h4>Year 3 - Completed</h4>
+                                <ul>
+                                    <li>Advanced Routing & Switching</li>
+                                    <li>Architecting on the Cloud</li>
+                                    <li>Big Data Technologies</li>
+                                    <li>Digital Transformation</li>
+                                    <li>Operating Systems</li>
+                                    <li>Experiential Learning</li>
+                                </ul>
+                            </div>
+                            <div class="module-year">
+                                <h4>Year 4 - Currently Studying</h4>
+                                <ul>
+                                    <li>Data Visualisation</li>
+                                    <li>Deep Learning & ML Ops</li>
+                                    <li>Enterprise Performance Architecture</li>
+                                    <li>Private Cloud Architecture</li>
+                                    <li>Project</li>
+                                    <li>Systems Operations & Developing</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="experience-section">
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="section-heading">
+            <p class="section-label">MY PROFESSIONAL JOURNEY</p>
+            <h2 class="section-title">Experience</h2>
+        </div>
+
+        <!-- Experience Timeline -->
+        <div class="experience-timeline">
+
+            <!-- IBM Internship -->
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <p class="date-label"> FEBRUARY 2026 — AUGUST 2026 </p>
+                    <h3> Technical Support Professional Intern </h3>
+                    <h4>IBM</h4>
+                    <p> Worked within IBM's technical support team, investigating customer cases involving IBM QRadar SIEM. </p>
+                    <ul>
+                        <li>Analysed security alerts, diagnostic information and system logs.</li>
+                        <li>Investigated technical issues and supported customer case resolution.</li>
+                        <li>Communicated with customers and collaborated with senior technical team members.</li>
+                    </ul>
+                    <span class="experience-tag">Technical Support</span>
+                    <span class="experience-tag">IBM QRadar</span>
+                    <span class="experience-tag">Cybersecurity</span>
+                </div>
+            </div>
+
+            <!-- An Post -->
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <p class="date-label"> NOVEMBER 2025 — DECEMBER 2025 </p>
+                    <h3>Postal Operative</h3>
+                    <h4>An Post</h4>
+                    <p> Worked as part of the postal operations team during the busy Christmas period. </p>
+                    <ul>
+                        <li>Supported daily postal processing and operational activities.</li>
+                        <li>Worked collaboratively within a fast-paced team environment.</li>
+                    </ul>
+                    <span class="experience-tag">Teamwork</span>
+                    <span class="experience-tag">Communication</span>
+                    <span class="experience-tag">Time Management</span>
+                </div>
+
+                <!-- Vinted -->
+            <div class="timeline-item">
+                <div class="timeline-card">
+                    <p class="date-label"> DECEMBER 2024 — NOVEMBER 2025 </p>
+                    <h3>Independent Seller</h3>
+                    <h4>Vinted</h4>
+                    <p>Worked as an independent seller on the Vinted platform, managing inventory and customer interactions. </p>
+                    <ul>
+                        <li>Created product listings and photographs to showcase items for sale.</li>
+                        <li>Managed buyer enquiries, sales, packaging and shipping independently.</li>
+                    </ul>
+                    <span class="experience-tag">E-commerce</span>
+                    <span class="experience-tag">Customer Communication</span>
+                    <span class="experience-tag">Online Selling</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects-section">
+    <div class="container">
+        <div class="section-heading">
+            <p class="section-label">WHAT I'VE BUILT</p>
+            <h2 class="section-title">Projects</h2>
+        </div>
+        <div id="projectCarousel" class="carousel slide" data-bs-ride="false">
+            <div class="project-counter">
+            <span id="currentProject">01</span>
+            <span class="counter-divider">/</span>
+            <span id="totalProjects">03</span>
+        </div>
+            <div class="carousel-inner">
+
+                <!-- Project 1 -->
+                <div class="carousel-item active">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/LuggageTracker.jpeg" alt="Luggage Tracking Website project">
+                        </div>
+                        <div class="project-content">
+                            <p class="date-label">SECOND YEAR GROUP PROJECT</p>
+                            <h3>Luggage Tracking Website</h3>
+                            <span class="project-status"><i class="bi bi-check-circle"></i> Completed</span>
+                            <p> Developed a dynamic luggage tracking website using Svelte and JavaScript, integrating MQTT messaging and a Supabase database hosted alongside Google Cloud infrastructure. </p>           
+                            <div class="project-tags">
+                                <span>Svelte</span>
+                                <span>JavaScript</span>
+                                <span>MQTT</span>
+                                <span>Supabase</span>
+                                <span>Google Cloud</span>
+                            </div>
+                            <a href="https://github.com/aaaaguirre/LuggageTracker" target="_blank" rel="noopener noreferrer" class="btn btn-custom project-github"><i class="bi bi-github"></i> View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="carousel-item">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/PHOOD.png" alt="Second project screenshot">
+                        </div>
+                        <div class="project-content">
+                            <p class="date-label">FIRST YEAR GROUP PROJECT</p>
+                            <h3>Food Doods - Healthy Foods Service</h3>
+                            <span class="project-status"><i class="bi bi-check-circle"></i> Completed</span>
+                            <p> Designed and developed a six-page responsive website for a company promoting healthy meal planning, using HTML, CSS and UI/UX principles to create an engaging online presence for young working professionals. </p>
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Bootstrap</span>
+                            </div>
+                            <a href="https://github.com/aaaaguirre/Food-Doods-Healthy-Foods-Service" target="_blank" rel="noopener noreferrer" class="btn btn-custom project-github"><i class="bi bi-github"></i> View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="carousel-item">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/Cloud-Based System.png" alt="Third project screenshot">
+                        </div>
+                        <div class="project-content">
+                            <p class="date-label">FINAL YEAR PROJECT</p>
+                            <h3>Cloud-Based System for Managing High-Demand Online Sales</h3>
+                            <span class="project-status"><i class="bi bi-hourglass-split"></i> In Progress</span>
+                            <p>Researching and prototyping a scalable cloud-based system designed to handle traffic surges during major online sales events, such as Black Friday and Christmas. Exploring real-time traffic monitoring, load balancing and automated resource scaling to improve performance, availability, security and cost efficiency.</p>
+                            <div class="project-tags">
+                                <span>AWS</span>
+                                <span>Docker</span>
+                                <span>Kubernetes</span>
+                                <span>Redis</span>
+                                <span>k6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+</section>
+
+
+<!-- Technical Skills Section -->
+<section id="skills" class="skills-section">
+    <div class="container">
+        <div class="section-heading">
+            <p class="section-label">WHAT I WORK WITH</p>
+            <h2 class="section-title">Technical Skills</h2>
+        </div>
+        <div class="row g-3">
+
+            <!-- Web Development -->
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <i class="bi bi-code-slash skill-icon"></i>
+                    <h3>Web Development</h3>
+                    <p>Building responsive websites and interactive applications using HTML, CSS, JavaScript and Svelte.</p>
+                </div>
+            </div>
+
+            <!-- Cloud & DevOps -->
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <i class="bi bi-cloud skill-icon"></i>
+                    <h3>Cloud & DevOps</h3>
+                    <p>Working with AWS, Google Cloud, Linux, Docker and Kubernetes to explore cloud-based solutions.</p>
+                </div>
+            </div>
+
+            <!-- Databases -->
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <i class="bi bi-database skill-icon"></i>
+                    <h3>Databases & Analytics</h3>
+                    <p>Using SQL, Supabase and data analysis techniques to organise and work with information.</p>
+                </div>
+            </div>
+
+            <!-- Programming -->
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <i class="bi bi-terminal skill-icon"></i>
+                    <h3>Programming</h3>
+                    <p>Developing programming knowledge and problem-solving skills through practical projects.</p>
+                </div>
+            </div>
+
+            <!-- Cybersecurity -->
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <i class="bi bi-shield-check skill-icon"></i>
+                    <h3>Cybersecurity & Testing</h3>
+                    <p>Experience with IBM QRadar SIEM, security analysis, software testing and quality assurance.</p>
+                </div>
+            </div>
+
+            <!-- Professional Skills -->
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <i class="bi bi-people skill-icon"></i>
+                    <h3>Professional Skills</h3>
+                    <p>Communication, teamwork, adaptability, organisation, time management and problem-solving.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Certifications Section -->
+<section id="certifications" class="certifications-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Introduction -->
+            <div class="col-lg-3 certificate-intro">
+                <p class="certificate-label">CONTINUOUS LEARNING</p>
+                <h2>My Certifications</h2>
+            </div>
+
+            <!-- Certificate 1: IBM QRadar -->
+            <div class="col-lg-3">
+                <div class="certificate-card">
+                    <div class="credly-badge">
+                        <div
+                            data-iframe-width="150"
+                            data-iframe-height="270"
+                            data-share-badge-id="c2c088f8-d3d6-4b4e-8b15-b45d7f07ae70"
+                            data-share-badge-host="https://www.credly.com">
+                        </div>
+                    </div>
+                    <h3>IBM QRadar SIEM Foundation</h3>
+                    <p>IBM</p>
+                </div>
+            </div>
+
+            <!-- Certificate 2: AWS -->
+            <div class="col-lg-3">
+                <div class="certificate-card">
+                    <div class="credly-badge">
+                        <div
+                            data-iframe-width="150"
+                            data-iframe-height="270"
+                            data-share-badge-id="056b17fe-1879-4a5a-a8bb-7e7afa077245"
+                            data-share-badge-host="https://www.credly.com">
+                        </div>
+                    </div>
+                    <h3>AWS Academy Graduate Cloud Architecting</h3>
+                    <p>AWS Academy</p>
+                </div>
+            </div>
+
+            <!-- Certificate 3: Docker -->
+            <div class="col-lg-3">
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/CognitiveClass Certificate - Docker Essentials.jpeg" alt="Docker Essentials certificate">
+                    </div>
+                    <h3>Docker Essentials</h3>
+                    <p>IBM</p>
+                </div>
+            </div>
+
+            <!-- Certificate 4: Cybersecurity -->
+            <div class="col-lg-3">
+                <div class="certificate-card">
+                    <div class="credly-badge">
+                        <div
+                            data-iframe-width="150"
+                            data-iframe-height="270"
+                            data-share-badge-id="4c9e977d-be45-40a3-aa98-867f71fb6fb9"
+                            data-share-badge-host="https://www.credly.com">
+                        </div>
+                    </div>
+                    <h3>Cybersecurity Fundamentals</h3>
+                    <p>IBM</p>
+                </div>
+            </div>
+
+            <!-- Certificate 5: Fundamentals of Encryption -->
+            <div class="col-lg-3">
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="images/CognitiveClass Certificate - Quantum-Safe Techniques.jpeg" alt="Fundamentals of Encryption certificate">
+                    </div>
+                    <h3>Fundamentals of Encryption</h3>
+                    <p>IBM</p>
+                </div>
+            </div>
+
+            <!-- Certificate 6: AI Fundamentals -->
+            <div class="col-lg-3">
+                <div class="certificate-card">
+                    <div class="credly-badge">
+                        <div
+                            data-iframe-width="150"
+                            data-iframe-height="270"
+                            data-share-badge-id="5e41a988-6991-4c8a-b9ef-1b348d2a43d5"
+                            data-share-badge-host="https://www.credly.com">
+                        </div>
+                    </div>
+                    <h3>AI Fundamentals</h3>
+                    <p>IBM</p>
+                </div>
+            </div>
+
+            <!-- Certificate 7: Open Source -->
+            <div class="col-lg-3">
+                <div class="certificate-card">
+                    <div class="credly-badge">
+                        <div
+                            data-iframe-width="150"
+                            data-iframe-height="270"
+                            data-share-badge-id="84ae489e-8dda-48dc-af92-2cd8d108b911"
+                            data-share-badge-host="https://www.credly.com">
+                        </div>
+                    </div>
+                    <h3>Open Source Foundations</h3>
+                    <p>IBM</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Activities Section -->
+<section id="activities" class="activities-section">
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="section-heading">
+            <p class="section-label">BEYOND THE CLASSROOM</p>
+            <h2 class="section-title">Activities</h2>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+
+                <!-- Activities Card -->
+                <div class="activities-card">
+                    <div class="activities-card-header">
+                        <h3>My Activities</h3>
+                    </div>
+                    <div class="activities-list">
+
+                        <!-- Activity 1 -->
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="bi bi-shield-lock"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p class="activity-category">SOCIETY</p>
+                                <h4>Hackers Society</h4>
+                                <p>Engaging with the university's technology and cybersecurity community and connecting with others who share an interest in technology.</p>
+                            </div>
+                        </div>
+
+                        <!-- Activity 2 -->
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="bi bi-code-slash"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p class="activity-category">COMMUNITY</p>
+                                <h4>Coding Ireland</h4>
+                                <p>Taking part in a coding community and developing my interest in programming and technology.</p>
+                            </div>
+                        </div>
+
+                        <!-- Activity 3 -->
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="bi bi-people"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p class="activity-category">SOCIETY</p>
+                                <h4>Women in STEM Society</h4>
+                                <p>Being part of a community that encourages women's participation and development in science, technology, engineering and mathematics.</p>
+                            </div>
+                        </div>
+
+                        <!-- Activity 4 -->
+                        <div class="activity-item">
+                            <div class="activity-icon">
+                                <i class="bi bi-lightbulb"></i>
+                            </div>
+                            <div class="activity-content">
+                                <p class="activity-category">WORKSHOPS & EVENTS</p>
+                                <h4>Technology & Career Events</h4>
+                                <p>Attending IBM workplace events, Google's AccelerateAI workshop, STEM Women Graduate Careers, Workday Future Females in Tech and the #GROW event.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section">
+    <div class="container">
+        <div class="contact-heading">
+            <h2>Fill in the form.<br>Let's connect.</h2>
+        </div>
+        <div class="contact-layout">
+
+            <!-- Contact Form -->
+            <div class="contact-form-area">
+                <form id="contactForm">
+                    <input type="hidden" name="access_key" value="46026cb0-09fb-4ea2-a450-e8840dad007f">
+                    <input type="hidden" name="subject" value="New Portfolio Contact Message">
+                    <input type="checkbox" name="botcheck" style="display:none;">
+                    <div class="contact-name-row">
+                        <input
+                            type="text"
+                            id="firstName"
+                            name="First Name"
+                            placeholder="First name"
+                            required
+                        >
+                        <input
+                            type="text"
+                            id="lastName"
+                            name="Last Name"
+                            placeholder="Last name"
+                            required
+                        >
+                    </div>
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        name="email"
+                        placeholder="Email"
+                        required
+                    >
+                    <textarea
+                        id="contactMessage"
+                        name="message"
+                        placeholder="Write your message"
+                        rows="5"
+                        required
+                    ></textarea>
+                    <button type="submit" class="btn btn-custom" id="submitButton">Send Message</button>
+                    <p id="formFeedback" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="portfolio-footer">
+    <div class="container">
+        <h2>Andrea Aguirre</h2>
+        <p class="footer-subtitle">Aspiring IT Manager & Computing Student</p>
+        <div class="footer-contact">
+            <a href="mailto:"> <i class="bi bi-envelope"></i> andrea.vtag@gmail.com </a>
+        </div>
+        <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/andrea-aguirr3/" target="_blank" aria-label="LinkedIn"> <i class="bi bi-linkedin"></i></a>
+            <a href="https://github.com/aaaaguirre" target="_blank" aria-label="GitHub"> <i class="bi bi-github"></i></a>
+        </div>
+        <div class="footer-divider"></div>
+        <p>© 2026 Andrea Aguirre.</p>
+        </div>
+</footer>
+
+<!-- Back to Top Button -->
+<button id="backToTop" title="Back to top" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- Bootstrap JS -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- My JavaScript file -->
+ <script src="scripts/myScripts.js"></script>
+
+<!-- Credly Embed Script -->
+ <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js">
+
+</script>
+</body>
+</html>
