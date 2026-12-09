@@ -272,6 +272,16 @@ h1, h2, h3, h4 {
     border: none;
 }
 
+.education-accordion .accordion-item::before {
+    display: none;
+    content: none;
+}
+
+.education-accordion::before {
+    display: none;
+    content: none;
+}
+
 .education-accordion .accordion-item {
     border: 1px solid var(--beige);
     border-radius: 10px;
