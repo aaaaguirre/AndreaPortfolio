@@ -867,6 +867,50 @@ h1, h2, h3, h4 {
     min-height: 130px;
 }
 
+/* Contact Information Modal */
+#contactInfoModal .modal-content {
+    background-color: var(--cream);
+    color: var(--charcoal);
+    border: 1px solid var(--beige);
+    border-radius: 15px;
+}
+
+#contactInfoModal .modal-header {
+    padding: 20px 25px;
+    border-bottom: 1px solid var(--beige);
+}
+
+#contactInfoModal .modal-body {
+    padding: 25px;
+}
+
+#contactInfoModal .modal-body p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+    font-family: var(--font-body);
+}
+
+#contactInfoModal .modal-body p:last-child {
+    margin-bottom: 0;
+}
+
+#contactInfoModal .modal-body a {
+    color: var(--charcoal);
+    text-decoration: none;
+    transition: color .3s ease;
+}
+
+#contactInfoModal .modal-body a:hover {
+    color: #82917D;
+}
+
+#contactInfoModal .modal-footer {
+    padding: 15px 25px;
+    border-top: 1px solid var(--beige);
+}
+
 /* Contact Buttons */
 .contact-buttons {
     display: flex;
