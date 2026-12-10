@@ -61,7 +61,7 @@ h1, h2, h3, h4 {
 .portfolio-navbar {
     background-color: var(--cream);
     border-bottom: 1px solid var(--beige);
-    padding 18px 0;
+    padding: 18px 0;
 }
 
 .portfolio-navbar .navbar-brand {
@@ -824,6 +824,7 @@ h1, h2, h3, h4 {
     box-shadow: 0 5px 20px rgba(51, 54, 56, 0.06);
 }
 
+
 /* Form Section */
 .contact-form-area {
     width: 100%;
@@ -866,8 +867,21 @@ h1, h2, h3, h4 {
     min-height: 130px;
 }
 
-.contact-form-area .btn-custom {
-    margin-top: 5px;
+/* Contact Buttons */
+.contact-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.contact-buttons .btn {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
 }
 
 /* Form Feedback */
@@ -893,7 +907,6 @@ h1, h2, h3, h4 {
     opacity: 0.6;
     cursor: not-allowed;
 }
-
 
 /* FOOTER */
 

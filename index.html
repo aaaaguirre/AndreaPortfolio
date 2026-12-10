@@ -610,6 +610,7 @@
     </div>
 </section>
 
+
 <!-- Contact Section -->
 <section id="contact" class="contact-section">
     <div class="container">
@@ -617,7 +618,7 @@
             <h2>Fill in the form.<br>Let's connect.</h2>
         </div>
         <div class="contact-layout">
-            
+
             <!-- Contact Form -->
             <div class="contact-form-area">
                 <form id="contactForm">
@@ -640,28 +641,33 @@
                             required
                         >
                     </div>
-                    <input
-                        type="email"
-                        id="contactEmail"
-                        name="email"
-                        placeholder="Email"
-                        required
-                    >
-                    <textarea
-                        id="contactMessage"
-                        name="message"
-                        placeholder="Write your message"
-                        rows="5"
-                        required
-                    ></textarea>
-                    <button type="submit" class="btn btn-custom" id="submitButton">Send Message</button>
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            name="email"
+                            placeholder="Email"
+                            required
+                        >
+                        <textarea
+                            id="contactMessage"
+                            name="message"
+                            placeholder="Write your message"
+                            rows="5"
+                            required
+                        ></textarea>
+
+                    <!-- Contact Buttons -->
+                    <div class="contact-buttons">
+                        <button type="submit" class="btn btn-custom" id="submitButton">Send Message</button>
+                        <button type="button" class="btn btn-outline-custom" data-bs-toggle="modal" data-bs-target="#contactInfoModal">View Contact Information</button>
+                    </div>
                     <p id="formFeedback" aria-live="polite"></p>
                 </form>
-                <button type="button" class="btn btn-outline-custom mt-3" data-bs-toggle="modal" data-bs-target="#contactInfoModal">View Contact Information</button>
             </div>
         </div>
     </div>
 </section>
+
 
 <!-- Contact Information Modal -->
 <div class="modal fade" id="contactInfoModal" tabindex="-1"
