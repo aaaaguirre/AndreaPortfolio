@@ -2,7 +2,7 @@
 
 ![](images/portfolio.gif)
 
-Welcome to my portfolio! This website showcases my academic journey, professional experience, technical skills, projects and interests as a final-year Cloud Computing student at Technological University Dublin.
+Welcome to my portfolio! This website showcases my academic journey, professional experience, technical skills, projects and interests as a final-year Cloud Computing student at TU Dublin.
 
 ## 🍃 About the Portfolio
 
@@ -26,11 +26,12 @@ The website uses a clean, responsive design with a warm neutral colour palette, 
 ## 🍃 Features
 
 - Responsive navigation bar with section links
-- Personal introduction and About Me section
+- Hero Section with access to Projects and About Me Sections
+- Introduction and About Me section
 - Education section with expandable module information
 - Professional experience timeline
 - Interactive project carousel
-- Technical skills displayed in six categories
+- Technical skills displayed
 - Certifications and activities sections
 - Contact form with input validation and submission feedback
 - Contact information modal
