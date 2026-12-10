@@ -617,7 +617,7 @@
             <h2>Fill in the form.<br>Let's connect.</h2>
         </div>
         <div class="contact-layout">
-
+            
             <!-- Contact Form -->
             <div class="contact-form-area">
                 <form id="contactForm">
@@ -657,10 +657,34 @@
                     <button type="submit" class="btn btn-custom" id="submitButton">Send Message</button>
                     <p id="formFeedback" aria-live="polite"></p>
                 </form>
+                <button type="button" class="btn btn-outline-custom mt-3" data-bs-toggle="modal" data-bs-target="#contactInfoModal">View Contact Information</button>
             </div>
         </div>
     </div>
 </section>
+
+<!-- Contact Information Modal -->
+<div class="modal fade" id="contactInfoModal" tabindex="-1"
+    aria-labelledby="contactInfoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="contactInfoModalLabel">Let's Connect!</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p><i class="bi bi-envelope"></i>andrea.vtag@gmail.com</p>
+                <p><i class="bi bi-linkedin"></i><a href="https://www.linkedin.com/in/andrea-aguirr3/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p>
+                <p><i class="bi bi-github"></i><a href="https://github.com/aaaaguirre" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-custom" data-bs-dismiss="modal"> Close </button>
+            </div>
+        </div>
+    </div>
+</div>
+
 
 <!-- Footer -->
 <footer class="portfolio-footer">
@@ -668,16 +692,17 @@
         <h2>Andrea Aguirre</h2>
         <p class="footer-subtitle">Aspiring IT Manager & Computing Student</p>
         <div class="footer-contact">
-            <a href="mailto:"> <i class="bi bi-envelope"></i> andrea.vtag@gmail.com </a>
+            <a href="mailto:andrea.vtag@gmail.com"><i class="bi bi-envelope"></i>andrea.vtag@gmail.com</a>
         </div>
         <div class="footer-socials">
-            <a href="https://www.linkedin.com/in/andrea-aguirr3/" target="_blank" aria-label="LinkedIn"> <i class="bi bi-linkedin"></i></a>
-            <a href="https://github.com/aaaaguirre" target="_blank" aria-label="GitHub"> <i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/andrea-aguirr3/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"> </i></a>
+            <a href="https://github.com/aaaaguirre" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"> </i></a>
         </div>
         <div class="footer-divider"></div>
-        <p>© 2026 Andrea Aguirre.</p>
-        </div>
+        <p>© 2026 Andrea Aguirre. All Rights Reserved.</p>
+    </div>
 </footer>
+
 
 <!-- Back to Top Button -->
 <button id="backToTop" title="Back to top" aria-label="Back to top">
