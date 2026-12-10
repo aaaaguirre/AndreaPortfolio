@@ -36,8 +36,9 @@ The website uses a clean, responsive design with a warm neutral colour palette, 
 - Contact information modal
 - Back-to-top button
 
-## 🍃 Project Structure
+## 🌿 Project Structure
 
+```text
 AndreaPortfolio/
 │
 ├── index.html
@@ -59,6 +60,7 @@ AndreaPortfolio/
     ├── PHOOD.png
     ├── profile-photo.jpeg
     └── sage+beige.jpeg
+```
 
 ## 🍃 Contact
 
